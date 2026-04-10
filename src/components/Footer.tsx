@@ -18,8 +18,11 @@ export default function Footer() {
             <Link href="/access">店舗情報</Link>
           </nav>
           <div className="space-y-2 text-sm">
-            <a href="#reserve" className="inline-block rounded-full bg-[#8b6b3f] px-4 py-2 text-white">
-              今だけの体験を予約する
+            <a
+              href={`tel:${storeInfo.tel?.replace(/-/g, "") ?? ""}`}
+              className="inline-block rounded-full bg-[#8b6b3f] px-4 py-2 text-white"
+            >
+              お電話で予約する
             </a>
             <div>
               <a href={storeInfo.instagramUrl} target="_blank" rel="noreferrer" className="underline">

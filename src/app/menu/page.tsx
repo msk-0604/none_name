@@ -9,7 +9,7 @@ import type { ProductSection } from "@/types/site";
 
 export const metadata: Metadata = {
   title: "一折の詳細",
-  description: "1万円の鰻弁当を中心に、予約・受け取り情報をまとめています。",
+  description: "11,000円の鰻弁当を中心に、予約・受け取り情報をまとめています。",
   alternates: { canonical: "/menu" },
 };
 

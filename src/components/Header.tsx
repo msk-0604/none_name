@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import MobileMenu from "@/components/MobileMenu";
+import { storeInfo } from "@/data/store";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -34,10 +35,10 @@ export default function Header() {
             <Link href="/news">お知らせ</Link>
             <Link href="/access">店舗情報</Link>
             <a
-              href="#reserve"
+              href={`tel:${storeInfo.tel?.replace(/-/g, "") ?? ""}`}
               className="rounded-full bg-[#8b6b3f] px-4 py-2 text-sm text-white"
             >
-              ご予約について
+              お電話で予約
             </a>
           </nav>
 

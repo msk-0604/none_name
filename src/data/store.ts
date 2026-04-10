@@ -7,8 +7,9 @@ export const storeInfo: StoreInfo = {
   openHours: "11:00 - 20:00",
   reservation: {
     isRequired: true,
-    note: "完全予約制です。詳細は店舗へご確認ください。",
+    note: "詳細・ご予約はお電話にて承ります（080-5638-4217）。",
   },
+  tel: "080-5638-4217",
   instagramUrl:
     "https://www.instagram.com/noname_unagi?igsh=MTN4eHI4ZzA1Mm84MA%3D%3D&utm_source=qr",
 };

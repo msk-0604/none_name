@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import gsap from "gsap";
+import { storeInfo } from "@/data/store";
 
 type MobileMenuProps = {
   open: boolean;
@@ -54,11 +55,11 @@ export default function MobileMenu({ open, onClose }: MobileMenuProps) {
             店舗情報
           </Link>
           <a
-            href="#reserve"
+            href={`tel:${storeInfo.tel?.replace(/-/g, "") ?? ""}`}
             onClick={onClose}
             className="mt-2 rounded-full bg-[#8b6b3f] px-4 py-3 text-center text-white"
           >
-            ご予約について
+            お電話で予約
           </a>
         </nav>
       </aside>

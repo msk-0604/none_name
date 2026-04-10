@@ -73,8 +73,11 @@ export default async function Home() {
             名を飾らず、記憶だけを残す体験を。
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <a href="#reserve" className="rounded-full bg-[#8b6b3f] px-5 py-3 text-sm text-white">
-              ご予約について
+            <a
+              href={`tel:${storeInfo.tel?.replace(/-/g, "") ?? ""}`}
+              className="rounded-full bg-[#8b6b3f] px-5 py-3 text-sm text-white"
+            >
+              お電話で予約
             </a>
             <a href="/menu" className="rounded-full border border-white/30 px-5 py-3 text-sm">
               一折の詳細を見る
@@ -128,7 +131,7 @@ export default async function Home() {
               "1日10食限定",
               "賞味期限20分",
               "完全予約制",
-              "1万円の鰻弁当のみ",
+              "11,000円の鰻弁当のみ",
               "ミシュラン星付き料理人監修",
               "1年後に閉店予定の希少性",
             ].map((item) => (
@@ -189,7 +192,11 @@ export default async function Home() {
             <dt className="text-[#d7c8ac]">予約</dt>
             <dd>{storeInfo.reservation.note}</dd>
             <dt className="text-[#d7c8ac]">電話番号</dt>
-            <dd>詳細は店舗へご確認ください。</dd>
+            <dd>
+              <a href={`tel:${storeInfo.tel?.replace(/-/g, "") ?? ""}`} className="underline">
+                {storeInfo.tel}
+              </a>
+            </dd>
             <dt className="text-[#d7c8ac]">SNS</dt>
             <dd>
               <a href={storeInfo.instagramUrl} target="_blank" rel="noreferrer" className="underline">

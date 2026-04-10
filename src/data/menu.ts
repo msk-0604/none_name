@@ -7,7 +7,7 @@ export const productSections: ProductSection[] = [
       {
         id: "signature-unagi-bento",
         name: "鰻弁当",
-        price: "10,000円",
+        price: "11,000円",
         description:
           "焼きの香りと余韻が立ち上がる、主役の一折。最も美味しい時間を逃さないため、受け取りからの時間も価値として設計しています。",
         image: "/images/unagi-main.png",

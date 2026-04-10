@@ -28,7 +28,11 @@ export default function AccessPage() {
             <dt className="text-[#d7c8ac]">予約</dt>
             <dd>{storeInfo.reservation.note}</dd>
             <dt className="text-[#d7c8ac]">電話番号</dt>
-            <dd>詳細は店舗へご確認ください。</dd>
+            <dd>
+              <a href={`tel:${storeInfo.tel?.replace(/-/g, "") ?? ""}`} className="underline">
+                {storeInfo.tel}
+              </a>
+            </dd>
             <dt className="text-[#d7c8ac]">Instagram</dt>
             <dd>
               <a href={storeInfo.instagramUrl} target="_blank" rel="noreferrer" className="underline">
